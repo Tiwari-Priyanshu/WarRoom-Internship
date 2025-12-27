@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WarRoom Strategy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <h1>COMMANDER LOGIN</h1>
+        <input type="email" id="email" placeholder="Enter Military ID (Email)">
+        <input type="password" id="password" placeholder="Passcode">
+        <button onclick="doLogin()">ENTER BASE</button>
+        <button onclick="doSignup()">NEW RECRUIT</button>
+    </div>
+
+    <div id="app-screen" style="display:none;">
+        <h2>WAR ROOM INVENTORY</h2>
+        <h3>Status: <span id="status">Secure</span></h3>
+        
+        <input type="text" id="itemName" placeholder="Weapon/Resource Name">
+        <input type="number" id="itemQty" placeholder="Quantity">
+        <button onclick="addItem()">ADD TO STOCKPILE</button>
+
+        <ul id="inventoryList"></ul>
+        
+        <button onclick="doLogout()" style="background:red; margin-top:20px;">LOGOUT</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+    background-color: black;
+    color: #0f0; /* Matrix Green */
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    padding: 50px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    background: #111;
+    border: 1px solid #0f0;
+    color: white;
+    width: 250px;
+}
+
+button {
+    background: #003300;
+    color: #0f0;
+    border: 1px solid #0f0;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #0f0;
+    color: black;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    border: 1px dashed #0f0;
+    margin: 5px auto;
+    width: 300px;
+    padding: 5px;
+}
